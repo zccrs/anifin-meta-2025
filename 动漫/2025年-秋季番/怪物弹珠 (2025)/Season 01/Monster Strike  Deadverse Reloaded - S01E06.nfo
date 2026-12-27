@@ -1,0 +1,43 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<episodedetails>
+  <plot>来自世界掠夺者的信号在妮奥的世界再次出现——那是一个已经失去主宝珠的世界。信号源是漂浮在太空中的巨大构造物。那是一个正朝行星坠落的巨大核心持有者！为防止其撞击地表，妮奥等人升空进入太空，潜入核心持有者内部，开始执行摧毁核心的殊死任务！</plot>
+  <lockdata>false</lockdata>
+  <dateadded>2026-12-14 17:24:25</dateadded>
+  <title>Ending and Beginning</title>
+  <rating>0</rating>
+  <year>2025</year>
+  <tmdbid>6624239</tmdbid>
+  <studio />
+  <art />
+  <actor>
+    <name>松冈祯丞</name>
+    <type>Actor</type>
+    <sortorder>0</sortorder>
+    <thumb>/config/metadata/People/松/松冈祯丞/folder.jpg</thumb>
+  </actor>
+  <actor>
+    <name>市之濑加那</name>
+    <type>Actor</type>
+    <sortorder>1</sortorder>
+    <thumb>/config/metadata/People/市/市之濑加那/folder.jpg</thumb>
+  </actor>
+  <actor>
+    <name>花泽香菜</name>
+    <type>Actor</type>
+    <sortorder>2</sortorder>
+    <thumb>/config/metadata/library/fe/fe4cdf2a733a65f5c84d279e388325fb/folder.jpg</thumb>
+  </actor>
+  <actor>
+    <name>水濑祈</name>
+    <type>Actor</type>
+    <sortorder>3</sortorder>
+    <thumb>/config/metadata/People/水/水濑祈/folder.jpg</thumb>
+  </actor>
+  <showtitle>怪物弹珠</showtitle>
+  <episode>6</episode>
+  <season>1</season>
+  <aired>2025-11-25</aired>
+  <fileinfo>
+    <streamdetails />
+  </fileinfo>
+</episodedetails>
