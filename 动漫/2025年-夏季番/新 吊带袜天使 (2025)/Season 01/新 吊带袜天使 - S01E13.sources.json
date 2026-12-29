@@ -108,6 +108,39 @@
         "group": "DKB"
       },
       "episode": 13
+    },
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "[新吊带袜天使 EP13 季终] 英配 官中",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "",
+      "page_url": "https://www.bilibili.com/video/BV1Y7ntzTEUd",
+      "score": 0,
+      "quality": {
+        "group": "B站",
+        "platform": "bilibili",
+        "up": "果壳_PDNS",
+        "play": 7603,
+        "duration_ms": 4216000
+      },
+      "episode": 13,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 13,
+        "ep_id": 0,
+        "cid": 0,
+        "bvid": "BV1Y7ntzTEUd",
+        "title": "[新吊带袜天使 EP13 季终] 英配 官中",
+        "long_title": "",
+        "duration_ms": 4216000,
+        "author": "果壳_PDNS",
+        "play": 7603
+      }
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
@@ -115,6 +148,7 @@
     "source": "public-rss",
     "sites": [
       "acg_rip",
+      "bilibili",
       "dmhy",
       "mikan_cn",
       "nyaa"

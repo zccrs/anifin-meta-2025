@@ -89,6 +89,40 @@
         "group": "喵萌奶茶屋&LoliHouse"
       },
       "episode": 3
+    },
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "【7月/扳机社】新吊带袜天使 第3话「真的很棒，就是那里」【中文字幕】",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "",
+      "page_url": "https://www.bilibili.com/video/BV1SE8PzDEcc",
+      "score": 70,
+      "quality": {
+        "subtitles": "中文",
+        "group": "B站",
+        "platform": "bilibili",
+        "up": "夏日幻听MCE",
+        "play": 1050149,
+        "duration_ms": 142000
+      },
+      "episode": 3,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 3,
+        "ep_id": 0,
+        "cid": 0,
+        "bvid": "BV1SE8PzDEcc",
+        "title": "【7月/扳机社】新吊带袜天使 第3话「真的很棒，就是那里」【中文字幕】",
+        "long_title": "",
+        "duration_ms": 142000,
+        "author": "夏日幻听MCE",
+        "play": 1050149
+      }
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
@@ -96,6 +130,7 @@
     "source": "public-rss",
     "sites": [
       "acg_rip",
+      "bilibili",
       "dmhy",
       "mikan_cn"
     ],

@@ -89,6 +89,41 @@
         "group": "喵萌奶茶屋&LoliHouse"
       },
       "episode": 1
+    },
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "4K『新 吊带袜天使』第1话 简中",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "",
+      "page_url": "https://www.bilibili.com/video/BV129GuznESh",
+      "score": 1070,
+      "quality": {
+        "resolution": "2160p",
+        "subtitles": "中文",
+        "platform": "bilibili",
+        "group": "B站",
+        "up": "4K影视放映屋",
+        "play": 78220,
+        "duration_ms": 2480000
+      },
+      "episode": 1,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 1,
+        "ep_id": 0,
+        "cid": 0,
+        "bvid": "BV129GuznESh",
+        "title": "4K『新 吊带袜天使』第1话 简中",
+        "long_title": "",
+        "duration_ms": 2480000,
+        "author": "4K影视放映屋",
+        "play": 78220
+      }
     }
   ],
   "license": "来源站点公开 RSS（仅保存链接与元数据，详见 NOTICE.md）",
@@ -96,6 +131,7 @@
     "source": "public-rss",
     "sites": [
       "acg_rip",
+      "bilibili",
       "dmhy",
       "mikan_cn"
     ],
