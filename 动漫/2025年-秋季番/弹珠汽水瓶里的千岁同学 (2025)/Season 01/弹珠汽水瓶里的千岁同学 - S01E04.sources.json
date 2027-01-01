@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "work_id": "2cf62f2a7e9d",
+  "title": "弹珠汽水瓶里的千岁同学",
+  "year": "2025",
+  "tmdb": "261343",
+  "path": "动漫/2025年-秋季番/弹珠汽水瓶里的千岁同学 (2025)",
+  "season": 1,
+  "episode": 4,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "弹珠汽水瓶里的千岁同学 第4话 沉入弹珠汽水瓶里的玻璃珠月亮",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "2025-11-12",
+      "page_url": "https://www.bilibili.com/bangumi/play/ep2309417",
+      "score": 500,
+      "quality": {
+        "platform": "bilibili",
+        "official": true,
+        "subtitles": "中文",
+        "group": "B站",
+        "duration_ms": 1426000
+      },
+      "episode": 4,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 4,
+        "ep_id": 2309417,
+        "cid": 33708378042,
+        "bvid": "BV1r31iBDEfS",
+        "season_id": 112481,
+        "title": "4",
+        "long_title": "沉入弹珠汽水瓶里的玻璃珠月亮",
+        "duration_ms": 1426000
+      }
+    }
+  ],
+  "license": "哔哩哔哩弹幕网用户使用协议",
+  "provenance": {
+    "name": "哔哩哔哩",
+    "url": "https://www.bilibili.com/",
+    "license": "哔哩哔哩弹幕网用户使用协议",
+    "terms": "https://www.bilibili.com/protocal/licence.html",
+    "source": "bilibili",
+    "sites": [
+      "bilibili"
+    ]
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "work_id": "2cf62f2a7e9d",
+  "title": "弹珠汽水瓶里的千岁同学",
+  "year": "2025",
+  "tmdb": "261343",
+  "path": "动漫/2025年-秋季番/弹珠汽水瓶里的千岁同学 (2025)",
+  "season": 1,
+  "episode": 7,
+  "default_index": 0,
+  "sources": [
+    {
+      "source": "bilibili",
+      "season": 1,
+      "release_title": "弹珠汽水瓶里的千岁同学 第7话 日常与非日常",
+      "magnet": "",
+      "infohash": "",
+      "torrent_url": "",
+      "size": 0,
+      "pub": "2025-12-24",
+      "page_url": "https://www.bilibili.com/bangumi/play/ep2496312",
+      "score": 500,
+      "quality": {
+        "platform": "bilibili",
+        "official": true,
+        "subtitles": "中文",
+        "group": "B站",
+        "duration_ms": 1406000
+      },
+      "episode": 7,
+      "direct": true,
+      "remaster": false,
+      "bili_ep": {
+        "ep": 7,
+        "ep_id": 2496312,
+        "cid": 34793130002,
+        "bvid": "BV1ZQqGBdEub",
+        "season_id": 112481,
+        "title": "7",
+        "long_title": "日常与非日常",
+        "duration_ms": 1406000
+      }
+    }
+  ],
+  "license": "哔哩哔哩弹幕网用户使用协议",
+  "provenance": {
+    "name": "哔哩哔哩",
+    "url": "https://www.bilibili.com/",
+    "license": "哔哩哔哩弹幕网用户使用协议",
+    "terms": "https://www.bilibili.com/protocal/licence.html",
+    "source": "bilibili",
+    "sites": [
+      "bilibili"
+    ]
+  }
+}
